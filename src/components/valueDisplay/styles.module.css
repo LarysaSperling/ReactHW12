@@ -1,0 +1,32 @@
+.app {
+  max-width: 600px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #4a7dff;
+}
+
+.box {
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid #e6e6e6;
+  border-radius: 12px;
+  text-align: left;
+}
+
+p {
+  margin: 8px 0;
+  font-size: 16px;
+}
